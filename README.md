@@ -1,4 +1,4 @@
-<img alt="Mirzhan Sagidolla. Founder of TEPTEZ, backend and security engineer, Astana, Kazakhstan." src="assets/banner.svg" width="100%">
+<img alt="Mirzhan Urazalinov Founder of TEPTEZ, backend and security engineer, Astana, Kazakhstan." src="assets/banner.svg" width="100%">
 
 I build security products in Rust, and one game on the side. Everything below is shipping or in use.
 
